@@ -11,7 +11,7 @@
 
   ## Software related
   Proxy-Provider = "throne";
-  QEMU-VM-Use-Case = false;
+  QEMU-VM-Use-Case = true;
 
   # Options
   ## Basic
@@ -30,7 +30,20 @@
     hl.monitor({output = "eDP-1", mode = "2560x1600@120", position = "1920x0", scale = 1.6})
     hl.monitor({output = "DP-1", mode = "3840x2560@120", position = "0x0", scale = 2})
   '';
-  OutputSettings = "output * resolution 2560x1600@165Hz scale 1.6";
+  OutputSettings = ''
+    output DP-1 {
+          enable
+          mode 3840x2160@120Hz
+          position 0 0
+          scale 2
+      }
+    output eDP-1 {
+          enable
+          mode 2560x1600@240.001Hz
+          position 1920 0
+          scale 1.6
+    }
+  '';
   ScaleLevel = "2";
-  WM = "Hyprland";
+  WM = "sway";
 }
