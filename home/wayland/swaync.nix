@@ -1,3 +1,4 @@
-{ ... }: {
+{ ... }:
+{
   services.swaync.enable = true;
 }

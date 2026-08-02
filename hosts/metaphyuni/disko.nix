@@ -1,4 +1,5 @@
-{ ... }: {
+{ ... }:
+{
   disko.devices = {
     disk = {
       "SSSTC_CL4-8D512_00233540017F" = {

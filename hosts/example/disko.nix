@@ -1,6 +1,7 @@
 # ZFS raid1 as root with encryption and zstd compression
 # see https://github.com/nix-community/disko/tree/master/example
-{ ... }: {
+{ ... }:
+{
   disko.devices = {
     disk = {
       mirror1 = {

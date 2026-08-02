@@ -1,4 +1,5 @@
-{ ... }: {
+{ ... }:
+{
   programs.fastfetch = {
     enable = true;
   };

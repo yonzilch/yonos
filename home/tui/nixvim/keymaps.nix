@@ -1,4 +1,5 @@
-{ ... }: {
+{ ... }:
+{
   programs.nixvim = {
     extraConfigLua = ''
       function ToggleLineNumber()

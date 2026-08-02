@@ -1,8 +1,6 @@
-{ pkgs, ... }: {
+{ pkgs, ... }:
+{
   programs.chromium = {
-    commandLineArgs = [
-      "--password-store=basic"
-    ];
     enable = true;
     # extensions = [ # see https://mynixos.com/home-manager/option/programs.chromium.extensions
     #   {
