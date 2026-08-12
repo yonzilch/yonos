@@ -14,20 +14,6 @@ A Nix and Flakes❄️ based config set customized with Occam's razor
 
 ---
 
-## Overview
-
-Here it is:
-
-![yonos-2026-06-12](-img/yonos-2026-06-12.png)
-
-
-## Document
-
-For personal reasons, I am unable to dedicate the time and effort required to create comprehensive documentation. I suggest using DeepWiki to analyze this project.
-
-[Document URL](https://deepwiki.com/yonzilch/yonos)
-
-
 ## Install
 
 ```
@@ -40,6 +26,25 @@ cd yonos
 bash install.sh
 
 ```
+
+
+## Overview
+
+- Hyprland on LapTop (Screenshot at 2026-06-12)
+
+![yonos-2026-06-12](-img/yonos-2026-06-12.png)
+
+- Sway on Desktop (Screenshot at 2025-11-30)
+
+![yonos-2025-11-30](-img/yonos-2025-11-30.png)
+
+
+## Document
+
+For personal reasons, I am unable to dedicate the time and effort required to create comprehensive documentation. I suggest using DeepWiki to analyze this project.
+
+[Document URL](https://deepwiki.com/yonzilch/yonos)
+
 
 ## License
 
