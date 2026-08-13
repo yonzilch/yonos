@@ -45,5 +45,5 @@
     }
   '';
   ScaleLevel = "2";
-  WM = "sway";
+  WM = "Hyprland";
 }
