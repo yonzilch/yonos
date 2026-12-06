@@ -113,7 +113,7 @@
   # ----------------------------------------------------------------------------
   # NixOS state version
   # See: https://mynixos.com/nixpkgs/option/system.stateVersion
-  StateVersion = "26.05";
+  StateVersion = "26.11";
 
   # Time zone
   # See: https://en.wikipedia.org/wiki/List_of_tz_database_time_zones

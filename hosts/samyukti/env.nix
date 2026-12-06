@@ -20,7 +20,7 @@
   KernelPackages = "linuxPackages_xanmod";
   KeyboardLayout = "us";
   Locale = "en_US.UTF-8";
-  StateVersion = "26.05";
+  StateVersion = "26.11";
   TimeSync-Method = "NTS";
   TimeZone = "Asia/Singapore";
   Username = "admin";
