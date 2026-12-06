@@ -42,8 +42,6 @@ with lib;
         "-19"
         "--long"
       ];
-      systemd.enable = true;
-      verbose = false;
     };
     kernel.sysctl = {
       "kernel.core_pattern" = "|/bin/false"; # Disable automatic core dumps
