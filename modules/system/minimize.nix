@@ -32,17 +32,15 @@ with lib;
   # Minimize services
   services = {
     gnome.gnome-keyring.enable = mkForce false;
-    journald = {
-      extraConfig = ''
-        Storage=volatile
-        Compress=yes
-        SystemMaxUse=50M
-        RuntimeMaxUse=10M
-        MaxFileSec=1day
-        MaxRetentionSec=1month
-        RateLimitInterval=30s
-        RateLimitBurst=1000
-      '';
+    journald.settings.Journal = {
+      Storage = "volatile";
+      Compress = "yes";
+      SystemMaxUse = "50M";
+      RuntimeMaxUse = "10M";
+      MaxFileSec = "1day";
+      MaxRetentionSec = "1month";
+      RateLimitIntervalSec = "30s";
+      RateLimitBurst = 1000;
     };
     timesyncd.enable = mkForce false;
   };
