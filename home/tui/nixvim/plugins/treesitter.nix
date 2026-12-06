@@ -4,6 +4,13 @@
     plugins.treesitter = {
       enable = true;
 
+      indent = {
+        enable = true;
+        disable = [
+          "ruby"
+        ];
+      };
+
       settings = {
         ensureInstalled = [
           "bash"
@@ -22,13 +29,6 @@
         highlight = {
           additional_vim_regex_highlighting = true;
           enable = true;
-        };
-
-        indent = {
-          enable = true;
-          disable = [
-            "ruby"
-          ];
         };
       };
     };
