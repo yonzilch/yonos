@@ -8,6 +8,6 @@
     #     id = "eimadpbcbfnmbkopoojfekhnkhdbieeh";
     #   }
     # ];
-    package = pkgs.brave;
+    package = pkgs.brave-origin;
   };
 }
