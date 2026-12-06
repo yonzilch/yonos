@@ -2,6 +2,6 @@
 {
   programs.joplin-desktop = {
     enable = true;
-    general.editor = "zeditor";
+    settings.editor = "zeditor";
   };
 }
