@@ -6,9 +6,9 @@
       interval = "weekly";
     };
     gvfs.enable = true;
-    scx = {
+    scx-loader = {
       enable = true;
-      scheduler = "scx_lavd";
+      config.default_sched = "scx_lavd";
     };
   };
 }
