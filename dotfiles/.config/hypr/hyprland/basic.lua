@@ -100,6 +100,10 @@ hl.config({
         },
     },
 
+    layers = {
+        layers_hog_keyboard_focus = true,
+    },
+
     misc = {
         always_follow_on_dnd           = true,
         disable_autoreload             = false,
@@ -112,7 +116,6 @@ hl.config({
         focus_on_activate              = true,
         initial_workspace_tracking     = 0,
         key_press_enables_dpms         = false,
-        layers_hog_keyboard_focus      = true,
         mouse_move_enables_dpms        = false,
         vfr                            = true,
     },
